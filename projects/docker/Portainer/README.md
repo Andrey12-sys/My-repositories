@@ -10,3 +10,10 @@
 
 
 Статус: учебная инструкция, запуск не проверен.
+
+
+## Пример проверки
+
+![Список контейнеров в Portainer](https://content.gitbook.com/content/MmwXfSb4bP3JyB8BLrAf/blobs/DABZ01BrAzfglOQb7nH0/2.20-containers-list.png)
+
+[Источник: документация Portainer](https://docs.portainer.io/user/docker/containers). Пример интерфейса, не результат локального запуска.
