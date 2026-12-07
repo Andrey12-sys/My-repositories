@@ -1,17 +1,40 @@
-## Репозиторий по дисциплине
+# Учебный репозиторий
 
-### Навигация
+Конспекты, практические задания и учебные проекты.
 
-- [Учебные проекты: Bash и Docker](./projects/README.md)
+## Теория
 
-- [Markdown](./markdown.md)
-- [Mermaid](./mermaid.md)
-- [Bash и командная строка](./Bash.md)
-- [Linux / Bash](./Linux/Bash/README.md)
-- [Git](./git.md)
-- [Самостоятельные задания по Bash](./README.md#практические-задания-bash)
-- [Мой сайт](https://andrey12-sys.github.io/My-repositories/)
-- [Репозиторий сайта](https://github.com/Andrey12-sys/My-repositories)
-**Примечание:** для открытия сайта необходимо включить GitHub Pages (ветка `DFGDFG`, папка `/(root)`) в Settings → Pages.
+- [Markdown](theory/markdown.md)
+- [Mermaid](theory/mermaid.md)
+- [Git](theory/git/README.md)
+- [Bash](theory/bash/README.md)
+- [Linux](theory/bash/linux.md)
+- [Docker](theory/docker/README.md)
 
-[Основной README](./README.md)
+## Практика
+
+- [Все проекты](projects/README.md)
+- [Bash — 8 заданий](projects/bash/README.md)
+- [Docker](projects/docker/README.md)
+- [Nginx — полный отчёт](projects/docker/Nginx/full-report.md)
+- [Веб-страница Nginx](projects/docker/Nginx/index.html)
+
+## Дополнительно
+
+- [Скриншоты](assets/screenshots/)
+- [Архив](archive/README.md)
+- [Учебный сайт](https://andrey12-sys.github.io/My-repositories/)
+
+## Структура
+
+```text
+My-repositories/
+├── README.md
+├── index.html
+├── theory/
+├── projects/
+│   ├── bash/
+│   └── docker/
+├── assets/screenshots/
+└── archive/
+```
