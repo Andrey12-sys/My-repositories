@@ -19,11 +19,13 @@
 | --- | --- |
 | [Теория](./theory/) | Конспекты по Markdown, Mermaid, Git, Bash, Linux и Docker |
 | [Bash](./projects/bash/README.md) | 8 небольших скриптов с описаниями и примерами запуска |
-| [Docker](./projects/docker/README.md) | 23 учебные работы с контейнерами и сервисами |
+| [Docker Labs](./DOCKER-LABS.md) | Отдельный каталог со списком 23 лабораторных работ |
 | [Архив](./archive/README.md) | Предыдущие версии материалов и дополнительные заметки |
 
 ## 🧭 Быстрый переход
 
+- [Docker Labs — все лабораторные работы](./DOCKER-LABS.md)
+- [Практика Docker — каталог работ](./projects/docker/README.md)
 - [Основы Markdown](./theory/markdown.md)
 - [Диаграммы Mermaid](./theory/mermaid.md)
 - [Git: основы и команды](./theory/git/README.md)
