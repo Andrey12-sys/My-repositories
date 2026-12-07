@@ -1,1 +1,76 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Учебный репозиторий</title><style>body{background:#101827;color:#e5edf8;font:18px system-ui;margin:0;padding:40px}main{max-width:850px;margin:auto}a{color:#7dd3fc}section{background:#172337;padding:24px;border-radius:16px;margin:20px 0}li{margin:12px 0}</style><main><h1>Учебный репозиторий</h1><p>Теория и практические работы</p><section><h2>Разделы</h2><ul><li><a href="https://github.com/Andrey12-sys/My-repositories/tree/DFGDFG/theory">Теория</a></li><li><a href="https://github.com/Andrey12-sys/My-repositories/tree/DFGDFG/projects/bash">Bash</a></li><li><a href="https://github.com/Andrey12-sys/My-repositories/tree/DFGDFG/projects/docker">Docker</a></li><li><a href="https://github.com/Andrey12-sys/My-repositories/tree/DFGDFG/archive">Архив</a></li></ul></section><section><h2>Веб-проект</h2><a href="projects/docker/Nginx/index.html">Nginx Lab</a></section></main></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Учебный репозиторий: теория, Bash, Linux, Git и Docker — конспекты и практические работы.">
+  <title>Учебный репозиторий — Andrey12-sys</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/site.css">
+  <script src="./assets/js/site.js" defer></script>
+</head>
+<body>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="На главную">
+      <span class="brand-mark">A</span>
+      <span>ANDREY<span class="brand-muted">.LAB</span></span>
+    </a>
+    <nav aria-label="Основная навигация">
+      <a href="#sections">Разделы</a>
+      <a href="#about">О проекте</a>
+      <a class="nav-github" href="https://github.com/Andrey12-sys/My-repositories" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> PERSONAL LEARNING SPACE</div>
+      <h1>Учись. Практикуйся.<br><span>Создавай.</span></h1>
+      <p class="hero-copy">Конспекты, команды и практические лабораторные работы по Linux, Bash, Git и Docker — в одном месте.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#sections">Открыть материалы <span>↓</span></a>
+        <a class="button button-secondary" href="https://github.com/Andrey12-sys/My-repositories" target="_blank" rel="noreferrer">Исходный код ↗</a>
+      </div>
+      <div class="hero-meta"><span>RU · Учебный проект</span><span>Обновляется по мере обучения</span></div>
+    </section>
+
+    <section class="section" id="sections">
+      <div class="section-heading">
+        <div><div class="eyebrow">НАВИГАЦИЯ</div><h2>Исследуй разделы</h2></div>
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="section-search" type="search" placeholder="Найти раздел..." aria-label="Найти раздел"></label>
+      </div>
+      <div class="cards" id="section-cards">
+        <a class="card card-featured" data-search="теория markdown mermaid git bash linux docker конспекты" href="https://github.com/Andrey12-sys/My-repositories/tree/DFGDFG/theory">
+          <div class="card-top"><span class="card-icon">⌘</span><span class="card-index">01 / THEORY</span></div>
+          <h3>Теория</h3><p>База знаний и заметки: от Markdown и Git до Linux и Docker.</p><span class="card-link">Перейти к конспектам <b>↗</b></span>
+        </a>
+        <a class="card" data-search="bash shell скрипты практика терминал" href="https://github.com/Andrey12-sys/My-repositories/tree/DFGDFG/projects/bash">
+          <div class="card-top"><span class="card-icon">$_</span><span class="card-index">02 / BASH</span></div>
+          <h3>Практика Bash</h3><p>Небольшие скрипты, работа с файлами, строками и командной строкой.</p><span class="card-link">8 упражнений <b>↗</b></span>
+        </a>
+        <a class="card" data-search="docker контейнеры nginx apache mysql postgres практика" href="https://github.com/Andrey12-sys/My-repositories/tree/DFGDFG/projects/docker">
+          <div class="card-top"><span class="card-icon">▣</span><span class="card-index">03 / DOCKER</span></div>
+          <h3>Практика Docker</h3><p>Учебные сценарии с контейнерами, базами данных и веб-серверами.</p><span class="card-link">23 работы <b>↗</b></span>
+        </a>
+        <a class="card" data-search="архив старые версии дополнительные материалы bash git" href="https://github.com/Andrey12-sys/My-repositories/tree/DFGDFG/archive">
+          <div class="card-top"><span class="card-icon">▤</span><span class="card-index">04 / ARCHIVE</span></div>
+          <h3>Архив</h3><p>Дополнительные материалы и предыдущие версии учебных заметок.</p><span class="card-link">Открыть архив <b>↗</b></span>
+        </a>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>Ничего не найдено. Попробуй другой запрос.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-copy"><div class="eyebrow">О ПРОЕКТЕ</div><h2>Учебный процесс<br>без хаоса.</h2><p>Репозиторий собирает теорию и практику в понятную структуру. Каждая лабораторная работа хранится отдельно и по возможности сопровождается инструкцией, примерами и результатами проверки.</p></div>
+      <div class="about-stats"><div><strong>4</strong><span>основных раздела</span></div><div><strong>8</strong><span>Bash-упражнений</span></div><div><strong>23</strong><span>Docker-темы</span></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="./"><span class="brand-mark">A</span><span>ANDREY<span class="brand-muted">.LAB</span></span></a><span>Учебный проект · <a href="https://github.com/Andrey12-sys">Andrey12-sys</a></span><a href="#top" class="back-top">Наверх ↑</a></footer>
+</body>
+</html>
