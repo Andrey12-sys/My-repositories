@@ -18,6 +18,12 @@ docker ps --filter name=lab-adminer
 
 Откройте http://localhost:8081; для входа потребуется отдельная база.
 
+### Пример проверки (официальный скриншот)
+
+![Интерфейс Adminer](https://www.adminer.org/static/images/adminer.webp)
+
+[Источник: официальный сайт Adminer](https://www.adminer.org/en/). Изображение не является результатом локального запуска.
+
 ## Очистка
 
 ```bash
