@@ -32,18 +32,22 @@
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     ```
     - Запустите Docker: После установки запустите приложение **Docker Desktop** из папки "Приложения".
-> Важно: Docker Desktop использует виртуализацию и требует, чтобы на вашем **Mac** был включен фреймворк **HyperKit**. Приложение автоматически настраивает все необходимые компоненты.
+> Примечание: Docker Desktop использует встроенные механизмы виртуализации macOS. Отдельно устанавливать или включать HyperKit вручную не требуется. Системные требования зависят от версии macOS и архитектуры Mac.
  
 - **Linux**
     - [Требования к обородуванию и ОС](https://docs.docker.com/desktop/setup/install/linux/)
     - **Ubuntu**
-        - `sudo apt update sudo apt install ca-certificates curl gnupg lsb-release -y`
-        - `sudo mkdir -p /etc/apt/keyrings curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg`
-        - `echo \ "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu \ $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null`
-        - `sudo apt update sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y`
-        - `sudo systemctl status docker`
-        - `sudo docker run hello-world`
-        - `reboot`
+        1. Обновите список пакетов и установите необходимые утилиты:
+           ```shell
+           sudo apt update
+           sudo apt install ca-certificates curl
+           ```
+        2. Затем следуйте актуальной [официальной инструкции Docker Engine для Ubuntu](https://docs.docker.com/engine/install/ubuntu/). В ней приведены команды добавления репозитория и установки для поддерживаемой версии Ubuntu.
+        3. Проверьте службу и тестовый контейнер:
+           ```shell
+           sudo systemctl status docker
+           sudo docker run hello-world
+           ```
     - **Alt Linux 11**
         - `su-`
         - `apt-get install docker-engine docker-compose`
@@ -120,8 +124,10 @@ docker system df -v
 ```
 Очистить все ненужные тома
 ```shell
-docker volume prune -a
+docker volume prune
 ```
+
+> **Осторожно:** команда удаляет все неиспользуемые Docker-тома в текущем Docker Engine. В томах могут храниться данные баз данных и других приложений. Перед очисткой проверьте список через `docker volume ls`; не запускайте очистку, если не уверены, что данные больше не нужны. Не используйте `-a` без отдельной необходимости.
 и для кэша всех сборок
 ```shell
 docker builder prune
@@ -153,7 +159,7 @@ docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker
  
 Если нужно только получить готовый образ, без создания и запуска контейнера, то
 ```shell
-docker pull welcome-to-docker
+docker pull docker/welcome-to-docker
 ```
 Получить состояние созданного и запущенного контейнера:
 ```shell
