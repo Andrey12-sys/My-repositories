@@ -2,6 +2,8 @@
 
 ### Навигация
 
+- [Учебные проекты: Bash и Docker](./projects/README.md)
+
 - [Markdown](./markdown.md)
 - [Mermaid](./mermaid.md)
 - [Bash и командная строка](./Bash.md)
