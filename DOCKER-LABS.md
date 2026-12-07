@@ -20,7 +20,7 @@
 | 10 | [Metasploitable2](./projects/docker/Metasploitable2/README.md) | Изолированная учебная среда |
 | 11 | [MongoDB](./projects/docker/MongoDB/README.md) | Документная база данных |
 | 12 | [MySQL](./projects/docker/MySQL/README.md) | Реляционная база данных |
-| 13 | [Nginx](./projects/docker/Nginx/README.md) | Веб-сервер Nginx |
+| 13 | [Nginx — инструкция](./projects/docker/Nginx/README.md) · [Отчёт](./projects/docker/Nginx/full-report.md) · [Скриншоты](./projects/docker/Nginx/screenshots/README.md) | Веб-сервер Nginx |
 | 14 | [Nodejs](./projects/docker/Nodejs/README.md) | Среда JavaScript |
 | 15 | [Ollama](./projects/docker/Ollama/README.md) | Локальный сервер моделей |
 | 16 | [Portainer](./projects/docker/Portainer/README.md) | Панель управления контейнерами |
